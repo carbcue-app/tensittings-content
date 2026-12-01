@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T13:17:28Z",
+  "generatedAt": "2026-12-01T13:49:52Z",
   "entries": [
     {
       "identifier": "call-of-the-wild",
@@ -198,6 +198,185 @@
       },
       "localizedSha256": {
         "de": "35addadade3d32312ad04f626e21b7532d9d59e7374abdb78014dcdb90b6e2e4"
+      }
+    },
+    {
+      "identifier": "tom-sawyer",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 11,
+      "byteSize": 458607,
+      "sha256Hex": "3e631b3e1ca9de371a5d5c86ebd9ae6eaa0a1d8e9acbac46806d6af90123f68c",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/tom-sawyer.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Die Abenteuer von Tom Sawyer"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/tom-sawyer.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "8061009acd045d2ce7b43459228964fffb439bfd0920843847500e54c6f9d4d0"
+      }
+    },
+    {
+      "identifier": "scarlet-letter",
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 13,
+      "byteSize": 531747,
+      "sha256Hex": "20cf7b48c5f5f66128edb95bcd7bd7d48d00b4305d495df4f6cc6d4e3bcad99e",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/scarlet-letter.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Der scharlachrote Buchstabe"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/scarlet-letter.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "40a86261be75a7f97c19f05f1d47def427941964dfab421a66bac7d5808ea567"
+      }
+    },
+    {
+      "identifier": "persuasion",
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 13,
+      "byteSize": 521109,
+      "sha256Hex": "c1914db2874c0894454185a469e935f05d5dec120d0282886535354ca8cfa2e6",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/persuasion.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Überredung"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/persuasion.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "a54745be778cbb7f2a3add1025faf680131e4911b4b90f407fc7ad39f9294e2f"
+      }
+    },
+    {
+      "identifier": "around-the-world",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 10,
+      "byteSize": 420610,
+      "sha256Hex": "42709f6ffc6ad8ca8223e0eed489063e5a9a14b397d36ae338684a3920c6a1ed",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/around-the-world.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Reise um die Erde in 80 Tagen"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/around-the-world.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "a7a51e52000d9b6493857f9abb2ffd3053810b54bcd9f4a560a342c050bc5c00"
+      }
+    },
+    {
+      "identifier": "journey-to-the-center",
+      "title": "Journey to the Center of the Earth",
+      "author": "Jules Verne",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 11,
+      "byteSize": 471483,
+      "sha256Hex": "38da63d205b8094ace48564866cf0236649a46fa45e208340bc509bc19d566ec",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/journey-to-the-center.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Die Reise zum Mittelpunkt der Erde"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/journey-to-the-center.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "0d48fbeabe286fe8d0937fe4577bae845c9d48ca6d199406d3e413b95253292f"
+      }
+    },
+    {
+      "identifier": "war-of-the-worlds",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 9,
+      "byteSize": 378369,
+      "sha256Hex": "9bd1a962e9b36bb33cb8477088e2203cbf8d38649e2a0594b9611aab338ab741",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/war-of-the-worlds.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [
+        "ES",
+        "CO"
+      ],
+      "localizedTitles": {
+        "de": "Der Krieg der Welten"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/war-of-the-worlds.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "e2e34a5aca4487b99b16f17728967ec6334acd549e0b7ab8f6d1c72a19fcfe49"
+      }
+    },
+    {
+      "identifier": "white-fang",
+      "title": "White Fang",
+      "author": "Jack London",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 12,
+      "byteSize": 444929,
+      "sha256Hex": "ef5c4d3b046fb0124e4636f5e10d2e04bbb5b56a536ccddaa4c27694f9823f60",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/white-fang.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Wolfsblut"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/white-fang.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "0170a6e95b168b3663124bbcf4005e75b06d6515c002beddd839928ab2f9d9b6"
+      }
+    },
+    {
+      "identifier": "wind-in-the-willows",
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "sourceCredit": "Standard Ebooks (CC0)",
+      "free": false,
+      "sittingCount": 12,
+      "byteSize": 370403,
+      "sha256Hex": "e1cd254dd6d9ccbb809612ee512905764106cf1f75e29eab7b1781c499c8a169",
+      "url": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-batch-2a/wind-in-the-willows.book.json",
+      "minAppVersion": "1.2",
+      "excludedStorefronts": [],
+      "localizedTitles": {
+        "de": "Der Wind in den Weiden"
+      },
+      "localizedUrls": {
+        "de": "https://github.com/carbcue-app/tensittings-content/releases/download/v1.3.0-books-de/wind-in-the-willows.de.book.json"
+      },
+      "localizedSha256": {
+        "de": "73dcacac1bfcf9590cd5c249c25af999e6c4c5756f4bda42452c1b28b0730fc2"
       }
     }
   ]
